@@ -22,7 +22,7 @@ export default function Footer() {
 					</p>
 
 					<p className="m-0">Teléfono: +1 234 567 890</p>
-					<p className="m-0">Dirección: Calle Falsa 123, Ciudad Imaginaria</p>
+					<p className="m-0">Dirección: Av. Principal 742, Of. 301, Centro</p>
 				</div>
 				
 				<div className="d-flex flex-column gap-4 justify-content-center align-items-center w-100 w-sm-50 p-3">
@@ -107,6 +107,7 @@ export default function Footer() {
 					href={pathroutes.linkedin}
 					title="Ir a LinkedIn.."
 					className="ms-1 text-white-50"
+					target="_blank"
 				>
 					Matias Fiordelli
 				</a>
