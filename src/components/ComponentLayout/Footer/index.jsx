@@ -102,7 +102,7 @@ export default function Footer() {
 				</div>
 			</div>
 			<p className="copyright p-2 m-0 text-center">
-				Copyright ©2024
+				Copyright ©{new Date().getFullYear()}{" "}
 				<a
 					href={pathroutes.linkedin}
 					title="Ir a LinkedIn.."
