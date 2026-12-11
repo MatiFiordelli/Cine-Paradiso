@@ -108,7 +108,7 @@ export default function Footer() {
 					title="Ir a LinkedIn.."
 					className="ms-1 text-white-50"
 				>
-					Alguien
+					Matias Fiordelli
 				</a>
 			</p>
 		</footer>
