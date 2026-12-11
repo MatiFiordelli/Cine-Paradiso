@@ -18,7 +18,7 @@ const pathroutes = {
   instagram: "https://www.instagram.com/",
   twitter: "https://www.twitter.com/",
   x: "https://www.x.com/",
-  linkedin: "https://www.linkedin.com/",
+  linkedin: "https://www.linkedin.com/in/matiasfiordelli/",
 };
 
 export default pathroutes;
